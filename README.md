@@ -6,7 +6,7 @@
 
 CandyRacing brings live data from **iRacing** and **Le Mans Ultimate** into nine movable overlays. See who is closing in, how your last lap compares and what an extra lap would cost in fuel. Build your layout with a simulated race before you join the grid.
 
-**[Download CandyRacing for Windows](https://github.com/CandyManHype/CandyRacing/releases/latest/download/CandyRacing-Setup.exe)**  ·  [Latest release](https://github.com/CandyManHype/CandyRacing/releases/latest)  ·  **[Give feedback](https://github.com/CandyManHype/CandySuite/issues/new?title=%5BCandyRacing%5D%20)**
+**[Download CandyRacing for Windows](https://github.com/CandyManHype/CandyRacing/releases/latest/download/CandyRacing-Setup.exe)**  ·  [Latest release](https://github.com/CandyManHype/CandyRacing/releases/latest)  ·  **[Give feedback](https://github.com/CandyManHype/CandyHub/issues/new?title=%5BCandyRacing%5D%20)**
 
 ## One lap can change the strategy
 
@@ -16,6 +16,8 @@ Imagine you are averaging **3.10 L per lap**. Your pace points to 30 laps remain
 <summary><strong>See the fuel calculator, reserves and pit stop settings</strong></summary>
 
 ![Fuel configuration and live sample showing a fuel deficit, projected finish and stop window](docs/strategy.png)
+
+*Screenshots show example configurations. For the current version, see [Releases](https://github.com/CandyManHype/CandyRacing/releases/latest).*
 
 </details>
 
@@ -48,17 +50,17 @@ Imagine you are averaging **3.10 L per lap**. Your pace points to 30 laps remain
 
 ## Installation and licensing
 
-Run **CandyRacing-Setup.exe** and open CandyRacing from the Windows Start menu. You can install CandyRacing on its own or through [CandySuite](https://github.com/CandyManHype/CandySuite). English is the default. You can switch to German in **Settings**.
+Run **CandyRacing-Setup.exe** and open CandyRacing from the Windows Start menu. You can install CandyRacing on its own or through [CandyHub](https://github.com/CandyManHype/CandyHub). English is the default. You can switch to German in **Settings**.
 
 - **Individual key** – Activate it in the app it belongs to. Existing individual keys still work.
-- **Suite key** – Open **Manage licence** in CandySuite, enter your `CSU-` key and choose **Activate offline**. Restart any open apps. One key covers all three apps on this PC under the same Windows account.
+- **CandyHub key** – Open **Manage licence** in CandyHub, enter your `CSU-` key and choose **Activate offline**. Restart any open apps. One key covers all three apps on this PC under the same Windows account.
 - **Need a key?** Use the request option in the app’s activation window. Share your PC ID privately. Downloading the installer again on the same PC does not require another key.
 
 Choose **Check for updates** below the logo to check GitHub. The app verifies the signature on the release information and checks the downloaded file against its checksum.
 
 ## What would you change?
 
-**[Give feedback](https://github.com/CandyManHype/CandySuite/issues/new?title=%5BCandyRacing%5D%20)** · [Browse existing reports](https://github.com/CandyManHype/CandySuite/issues)
+**[Give feedback](https://github.com/CandyManHype/CandyHub/issues/new?title=%5BCandyRacing%5D%20)** · [Browse existing reports](https://github.com/CandyManHype/CandyHub/issues)
 
 Which simulator, car class, session and overlay were you using? Tell us whether you can reproduce the behaviour in preview mode. Please include the app version.
 
@@ -66,4 +68,4 @@ Which simulator, car class, session and overlay were you using? Tell us whether 
 
 ---
 
-[CandySuite](https://github.com/CandyManHype/CandySuite)  ·  [CandyTool](https://github.com/CandyManHype/CandyTool)  ·  [CandyTweak](https://github.com/CandyManHype/CandyTweaks)
+[CandyHub](https://github.com/CandyManHype/CandyHub)  ·  [CandyTool](https://github.com/CandyManHype/CandyTool)  ·  [CandyTweak](https://github.com/CandyManHype/CandyTweaks)
